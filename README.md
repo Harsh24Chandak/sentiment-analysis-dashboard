@@ -1,14 +1,3 @@
----
-title: Sentiment Analysis Dashboard
-emoji: 😊
-colorFrom: blue
-colorTo: green
-sdk: streamlit
-sdk_version: 1.32.0
-app_file: app.py
-pinned: false
----
-
 # 😊 Real-Time Sentiment Analysis Dashboard
 
 **By Harsh Chandak | KIT Kolhapur**
@@ -34,7 +23,7 @@ This application uses Hugging Face's DistilBERT model to analyze sentiment in re
 
 ## Quick Start (Local)
 ```bash
-git clone https://huggingface.co/spaces/YOUR_USERNAME/sentiment-analysis-dashboard
+git clone git clone https://github.com/Harsh24Chandak/sentiment-analysis-dashboard.git
 cd sentiment-analysis-dashboard
 pip install -r requirements.txt
 streamlit run app/streamlit_app.py
